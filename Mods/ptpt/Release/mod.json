@@ -2,7 +2,7 @@
   "id": "pt-pt",
   "name": "Português (Portugal)",
   "version": "1.0.0",
-  "game_versions": ["2.2.1"],
+  "game_versions": ["2.2.1", "2.2.2"],
   "author": "SuperSpeed & Gemini Hydrogen",
   "description": "Tradução completa para Português de Portugal (PT-PT) feita por SuperSpeed com auxílio do Gemini AI. Ativa o mod e escolhe Português (Portugal) em Definições > Áudio e texto > Idioma. Atualizações incrementais.",
   "api": 1,
@@ -11,4 +11,5 @@
     "language",
     "translation"
   ]
+}
 }
