@@ -1,0 +1,28 @@
+{
+  "mods": {
+    "pt-pt": {
+      "name": "Português (Portugal)",
+      "author": "SuperSpeed & Gemini Hydrogen",
+      "description": "Tradução completa para Português de Portugal (PT-PT) feita por SuperSpeed com auxílio do Gemini AI. Ativa o mod e escolhe Português (Portugal) em Definições > Áudio e texto > Idioma.",
+      "versions": {
+        "1.0.0": ["2.2.1"]
+      },
+      "tags": [
+        "language",
+        "translation"
+      ]
+    },
+    "google-translate": {
+      "name": "Português (Google Translate Edition)",
+      "author": "SuperSpeed & Gemini Hydrogen",
+      "description": "Edição caótica inspirada no Google Tradutor e no MF Google Translate Edition, feita por SuperSpeed com auxílio do Gemini AI. Ativa o mod e escolhe Português (Google) em Manias > Som e texto > Língua.",
+      "versions": {
+        "1.0.0": ["2.2.1"]
+      },
+      "tags": [
+        "language",
+        "translation"
+      ]
+    }
+  }
+}
