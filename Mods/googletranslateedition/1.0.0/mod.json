@@ -1,0 +1,14 @@
+{
+  "id": "google-translate",
+  "name": "Português (Google Translate Edition)",
+  "version": "1.0.0",
+  "game_versions": ["2.2.1"],
+  "author": "SuperSpeed & Gemini Hydrogen",
+  "description": "Edição caótica inspirada no Google Tradutor e no MF Google Translate Edition, feita por SuperSpeed com auxílio do Gemini AI. Ative o mod e escolha Português (Google) em Manias > Som e texto > Língua.",
+  "api": 1,
+  "revision": 1,
+  "tags": [
+    "language",
+    "translation"
+  ]
+}
